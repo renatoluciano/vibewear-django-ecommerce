@@ -1,0 +1,17 @@
+# Ambiente Virtual
+venv/
+.venv/
+env/
+
+# Python (Arquivos compilados e caches)
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Configurações do editor (VS Code / PyCharm)
+.vscode/
+.idea/
+
+# Arquivos locais de banco de dados e chaves (Segurança!)
+.env
+db.sqlite3
